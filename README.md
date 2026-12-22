@@ -1,5 +1,12 @@
 
 <div align="center">
+  <div align="center">
+  <img src="cybersecurity-banner.png"
+       width="100%"
+       alt="Sanket Suryawanshi Cybersecurity Banner"/>
+</div>
+
+<br/>
 
 # SANKET SURYAWANSHI
 
