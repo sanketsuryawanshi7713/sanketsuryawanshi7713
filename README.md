@@ -1,5 +1,4 @@
 
-<div align="center">
   <div align="center">
   <img src="cybersecurity-banner.png"
        width="100%"
