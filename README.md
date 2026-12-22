@@ -1,8 +1,9 @@
-
-  <div align="center">
-  <img src="cybersecurity-banner.png"
-       width="100%"
-       alt="Sanket Suryawanshi Cybersecurity Banner"/>
+<div align="center">
+  <img
+    src="https://raw.githubusercontent.com/sanketsuryawanshi7713/sanketsuryawanshi7713/main/assets/cybersecurity-banner.png"
+    width="100%"
+    alt="Sanket Suryawanshi Cybersecurity Banner"
+  />
 </div>
 
 <br/>
